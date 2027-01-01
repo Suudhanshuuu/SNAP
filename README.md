@@ -14,6 +14,10 @@ It is written in Kotlin with the Android framework only. There is no WebView, no
 - After saving, a "Saved!" card shows a preview of the picture. You can share it to WhatsApp, Instagram, Facebook, X or Reddit (when installed), or open the full Android share list.
 - No internet permission. The app sends no data anywhere.
 
+## Screenshots
+
+![Welcome screen](screenshots/01-welcome.jpg) ![Live camera](screenshots/02-camera.jpg) ![Photo wall](screenshots/03-wall.jpg) ![Saved card](screenshots/04-saved.jpg)
+
 ## Requirements
 
 - Windows with Git Bash (the build script is a bash script).
