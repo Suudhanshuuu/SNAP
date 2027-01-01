@@ -1,0 +1,25 @@
+# Build output
+build/
+SNAP.apk
+SNAP.apk.idsig
+*.apk
+*.idsig
+
+# Signing keys and passwords (never upload these)
+keystore/
+*.keystore
+*.jks
+*.p12
+keystore.properties
+.env
+
+# Tool and IDE files
+.freebuff/
+.idea/
+.gradle/
+*.iml
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
