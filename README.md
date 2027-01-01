@@ -16,7 +16,7 @@ It is written in Kotlin with the Android framework only. There is no WebView, no
 
 ## Screenshots
 
-![Welcome screen](screenshots/01-welcome.jpg) ![Live camera](screenshots/02-camera.jpg)
+![Welcome screen](screenshots/01-welcome.png) ![Live camera](screenshots/02-camera.png)
 
 ## Requirements
 
